@@ -149,4 +149,4 @@ See [`CASE_STUDY.md`](CASE_STUDY.md) for the project story, modeling decisions, 
 
 - [Kaggle Profile](https://www.kaggle.com/tarekmasryo)
 - [GitHub Projects](https://github.com/tarekmasryo)
-- [LinkedIn](https://www.linkedin.com/in/tarekmasryo)
+- [LinkedIn](https://www.linkedin.com/in/tarek-masryo/)
